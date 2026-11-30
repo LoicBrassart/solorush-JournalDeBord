@@ -63,17 +63,25 @@ On choisit le sujet, puis:
     - une nouvelle page
     - lien dynamique Home->Log
     - Header omnipresent avec lien ->Home
-
-- supprimer un article
+- ✅ supprimer un article
   - [bdd] une requete SQL
   - [backend] une nouvelle route DELETE/logs/:id
   - [frontend]
     - un bouton "supprimer"
     - ajouter une confirmation
     - ajouter des toasts
+- créer un log
+  - [sql] requete d'insertion
+  - [back] nouvelle route
+    - utilisation de req.body
+    - ajout de app.use(json())
+    - ATTENTION AUX INJECTIONS SQL BORDEYL !
+  - [front] formulaire
+    - créer nouvelle page
+    - update menu navigation
 
 - créer un PBacklog
 - créer un SBacklog
 - créer une maquette
 
-Partie enregistree: 9
+Partie enregistree: 11

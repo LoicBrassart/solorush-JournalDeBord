@@ -1,4 +1,4 @@
-import express from "express";
+import express, { json } from "express";
 import { config } from "dotenv";
 import cors from "cors";
 import { Pool } from "pg";
@@ -7,6 +7,7 @@ config();
 const PORT = process.env.API_PORT;
 const app = express();
 app.use(cors());
+app.use(json());
 
 const db = new Pool({
   host: process.env.PG_HOST,
@@ -38,6 +39,15 @@ app.delete("/logs/:id", async (req, res) => {
     Number(req.params.id),
   ]);
   res.json(rows[0]);
+});
+
+app.post("/logs", async (req, res) => {
+  const { rows } = await db.query(
+    `INSERT INTO log (title, date, content) VALUES ($1, now(), $2)`,
+    [req.body.title, req.body.content],
+  );
+
+  res.json(rows);
 });
 
 app.listen(PORT, () => {
