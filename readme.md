@@ -70,7 +70,7 @@ On choisit le sujet, puis:
     - un bouton "supprimer"
     - ajouter une confirmation
     - ajouter des toasts
-- créer un log
+- ✅ créer un log
   - [sql] requete d'insertion
   - [back] nouvelle route
     - utilisation de req.body
@@ -79,9 +79,13 @@ On choisit le sujet, puis:
   - [front] formulaire
     - créer nouvelle page
     - update menu navigation
+    - créer formulaire
+      - onSubmit
+      - FormData
+      - fetch
 
 - créer un PBacklog
 - créer un SBacklog
 - créer une maquette
 
-Partie enregistree: 11
+Partie enregistree: 11.5
