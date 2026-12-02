@@ -2,7 +2,7 @@ import { Link, Route, Routes } from "react-router";
 import HomePage from "./pages/HomePage";
 import LogPage from "./pages/LogPage";
 import CreateLogPage from "./pages/CreateLogPage";
-import LogEditPage from "./pages/LogEditPage";
+import EditLogPage from "./pages/EditLogPage";
 
 function App() {
   return (
@@ -22,7 +22,7 @@ function App() {
       <Routes>
         <Route path="/" element={<HomePage />} />
         <Route path="/:id" element={<LogPage />} />
-        <Route path="/editLog/:id" element={<LogEditPage />} />
+        <Route path="/editLog/:id" element={<EditLogPage />} />
         <Route path="/createLog" element={<CreateLogPage />} />
       </Routes>
     </>

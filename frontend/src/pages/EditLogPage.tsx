@@ -3,7 +3,7 @@ import { useNavigate, useParams } from "react-router";
 import type { Log } from "../types/Log";
 import { toast } from "react-toastify";
 
-export default function LogEditPage() {
+export default function EditLogPage() {
   const { id } = useParams();
   const navigate = useNavigate();
   const [log, setLog] = useState<Log | null>(null);
