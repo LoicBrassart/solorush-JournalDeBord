@@ -3,7 +3,6 @@ import type { SubmitEvent } from "react";
 export default function CreateLogPage() {
   const hSubmit = (evt: SubmitEvent) => {
     evt.preventDefault();
-    console.log("form soumis !");
     const formData = new FormData(evt.target);
     const data = Object.fromEntries(formData);
 
