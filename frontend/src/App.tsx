@@ -14,7 +14,7 @@ function App() {
               <Link to="/">Back to la maison !</Link>
             </li>
             <li>
-              <Link to="/createLog">Créer un Log</Link>
+              <Link to="/create-log">Enregistrer un Log</Link>
             </li>
           </ul>
         </nav>
@@ -22,8 +22,7 @@ function App() {
       <Routes>
         <Route path="/" element={<HomePage />} />
         <Route path="/:id" element={<LogPage />} />
-        <Route path="/editLog/:id" element={<EditLogPage />} />
-        <Route path="/createLog" element={<CreateLogPage />} />
+        <Route path="/create-log" element={<CreateLogPage />} />
       </Routes>
     </>
   );

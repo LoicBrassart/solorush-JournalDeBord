@@ -99,4 +99,4 @@ On choisit le sujet, puis:
 - créer un SBacklog
 - créer une maquette
 
-Partie enregistree: 11.5
+Partie enregistree: 12

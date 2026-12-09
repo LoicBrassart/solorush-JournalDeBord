@@ -42,12 +42,12 @@ app.delete("/logs/:id", async (req, res) => {
 });
 
 app.post("/logs", async (req, res) => {
+  const { title, content } = req.body;
   const { rows } = await db.query(
-    `INSERT INTO log (title, date, content) VALUES ($1, now(), $2)`,
-    [req.body.title, req.body.content],
+    `INSERT INTO log (title, content, date) VALUES ($1,$2, NOW());`,
+    [title, content],
   );
-
-  res.json(rows);
+  res.status(201).json(rows);
 });
 
 app.put("/logs/:id", async (req, res) => {
