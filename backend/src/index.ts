@@ -41,6 +41,15 @@ app.delete("/logs/:id", async (req, res) => {
   res.json(rows[0]);
 });
 
+app.post("/logs", async (req, res) => {
+  const { title, content } = req.body;
+  const { rows } = await db.query(
+    `INSERT INTO log (title, content, date) VALUES ($1,$2, NOW());`,
+    [title, content],
+  );
+  res.status(201).json(rows);
+});
+
 app.listen(PORT, () => {
   console.log(`API available on http://localhost:${PORT} !`);
 });
