@@ -22,6 +22,7 @@ function App() {
       <Routes>
         <Route path="/" element={<HomePage />} />
         <Route path="/:id" element={<LogPage />} />
+        <Route path="/edit-log/:id" element={<EditLogPage />} />
         <Route path="/create-log" element={<CreateLogPage />} />
       </Routes>
     </>

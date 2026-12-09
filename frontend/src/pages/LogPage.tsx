@@ -36,8 +36,8 @@ export default function LogPage() {
   return (
     <article>
       <h2>
-        {log.title} (n°{id})<button onClick={hDeleteLog}>♻️</button>
-        <Link to={`/editLog/${id}`}>📝</Link>
+        {log.title} (n°{id})<button onClick={hDeleteLog}>X</button>
+        <Link to={`/edit-log/${id}`}>📝</Link>
       </h2>
       <h3>{log.date}</h3>
       <p>{log.content}</p>

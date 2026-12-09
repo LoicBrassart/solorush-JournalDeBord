@@ -50,9 +50,10 @@ app.post("/logs", async (req, res) => {
   res.status(201).json(rows);
 });
 
-app.put("/logs/:id", async (req, res) => {
-  const { id } = req.params;
+app.put("/logs/:rawId", async (req, res) => {
+  const { rawId } = req.params;
   const { title, content } = req.body;
+  const id = Number(rawId);
   const { rows } = await db.query(
     `UPDATE log SET title=$1, content=$2 WHERE id=$3`,
     [title, content, id],
