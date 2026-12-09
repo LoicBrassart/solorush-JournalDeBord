@@ -83,9 +83,20 @@ On choisit le sujet, puis:
       - onSubmit
       - FormData
       - fetch
+- modifier un log
+  - [bdd] écrire la requete de modification (on ne touchera pas au createdAt, on aurait pu ajouter un updatedAt mais c'est pas fait 🤷)
+  - [backend] écrire la nouvelle route, qui ira chercher des infos dans req.params _et_ req.body
+  - [front] formulaire dédié
+    - nouvelle route /editLog/:id
+    - nouvelle Page
+      - appelle l'api pour récupérer les infos originales du Log
+      - preremplit les champs du formulaire avec les données de l'api
+      - soumission presque identique à la creation
+        - changer l'url et le verbe
+    - lien depuis /:id vers /editLog/:id
 
 - créer un PBacklog
 - créer un SBacklog
 - créer une maquette
 
-Partie enregistree: 11.5
+Partie enregistree: 12
