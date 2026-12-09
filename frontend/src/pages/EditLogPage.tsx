@@ -1,11 +1,9 @@
 import { useEffect, useState, type SubmitEvent } from "react";
-import { useNavigate, useParams } from "react-router";
+import { useParams } from "react-router";
 import type { Log } from "../types/Log";
-import { toast } from "react-toastify";
 
 export default function EditLogPage() {
   const { id } = useParams();
-  const navigate = useNavigate();
   const [log, setLog] = useState<Log | null>(null);
 
   useEffect(() => {
