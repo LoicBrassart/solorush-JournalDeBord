@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { useNavigate, useParams } from "react-router";
+import { Link, useNavigate, useParams } from "react-router";
 import type { Log } from "../types/Log";
 import { toast } from "react-toastify";
 
@@ -37,6 +37,7 @@ export default function LogPage() {
     <article>
       <h2>
         {log.title} (n°{id})<button onClick={hDeleteLog}>X</button>
+        <Link to={`/edit-log/${id}`}>📝</Link>
       </h2>
       <h3>{log.date}</h3>
       <p>{log.content}</p>

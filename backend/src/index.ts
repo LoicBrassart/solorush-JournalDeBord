@@ -41,6 +41,17 @@ app.delete("/logs/:id", async (req, res) => {
   res.json(rows[0]);
 });
 
+app.put("/logs/:rawId", async (req, res) => {
+  const { rawId } = req.params;
+  const { title, content } = req.body;
+  const id = Number(rawId);
+  const { rows } = await db.query(
+    `UPDATE log SET title=$1, content=$2 WHERE id=$3`,
+    [title, content, id],
+  );
+  res.json(rows[0]);
+});
+
 app.listen(PORT, () => {
   console.log(`API available on http://localhost:${PORT} !`);
 });
