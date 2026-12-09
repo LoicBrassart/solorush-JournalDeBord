@@ -2,6 +2,7 @@ import { Link, Route, Routes } from "react-router";
 import HomePage from "./pages/HomePage";
 import LogPage from "./pages/LogPage";
 import CreateLogPage from "./pages/CreateLogPage";
+import EditLogPage from "./pages/EditLogPage";
 
 function App() {
   return (
